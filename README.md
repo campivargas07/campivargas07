@@ -49,6 +49,12 @@ Coding agents · Spec-Driven Development · despliegue en Vercel.
 
 ---
 
+### AI Tools
+
+![Cursor](https://img.shields.io/badge/Cursor-191919?style=for-the-badge&logo=cursor&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-1768AB?style=for-the-badge) ![Codex](https://img.shields.io/badge/Codex-157361?style=for-the-badge&logo=openai&logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude%20Code-A5533D?style=for-the-badge&logo=claude&logoColor=white)
+
+---
+
 ### Marketing Tech y medición
 
 ![Meta Ads](https://img.shields.io/badge/Meta%20Ads-1855A9?style=for-the-badge&logo=meta&logoColor=white) ![Resend](https://img.shields.io/badge/Resend-171717?style=for-the-badge&logo=resend&logoColor=white) ![Bigin CRM](https://img.shields.io/badge/Bigin%20CRM-217049?style=for-the-badge) ![GA4](https://img.shields.io/badge/GA4-A9550D?style=for-the-badge&logo=googleanalytics&logoColor=white) ![Google Tag Manager](https://img.shields.io/badge/Google%20Tag%20Manager-235BA5?style=for-the-badge&logo=googletagmanager&logoColor=white)
