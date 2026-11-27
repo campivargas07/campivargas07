@@ -5,25 +5,55 @@ México · Abierto a oportunidades en México y remoto LATAM
 
 Construyo agentes que consultan documentos, usan herramientas y derivan casos a una persona cuando hace falta. Mi experiencia en diseño digital y marketing me ayuda a conectar esos sistemas con flujos de trabajo reales.
 
-## De la interfaz a la conversión
+## 🛠️ Tech Stack
 
-```typescript
-const pipeline = [
-  "01 · Diseñar la experiencia",
-  "02 · Construir la plataforma",
-  "03 · Integrar IA y conocimiento",
-  "04 · Automatizar la operación",
-  "05 · Lanzar y medir",
-] as const;
-```
+**Diseño → Desarrollo → IA → Automatización → Medición**
 
-| Etapa | Stack |
-| :--- | :--- |
-| **01 · Diseñar** | Diseño de interfaces (UI), generación y edición de imágenes con IA y creatividades publicitarias. |
-| **02 · Construir** | **Python, TypeScript y SQL** · Next.js, React, FastAPI, APIs REST, WebSockets y OAuth · PostgreSQL, Redis, NoSQL, Pandas, NumPy y pipelines de datos. |
-| **03 · Integrar IA** | **LangGraph, LangChain, MCP y OpenAI API** · sistemas multiagente, tool calling, guardrails y revisión humana · RAG, embeddings, Qdrant, prompt engineering y evaluación de recuperación. |
-| **04 · Automatizar** | **Eve, Vercel AI SDK, n8n y Activepieces** · Resend y Bigin CRM · coding agents, Spec-Driven Development, Git, GitHub, Docker y Vercel. |
-| **05 · Lanzar y medir** | **Meta Ads** para adquisición · **GA4, Google Tag Manager y Meta Conversions API** para medición. |
+### IA, agentes y RAG
+
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-205C54?style=for-the-badge&logo=langchain&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-18181B?style=for-the-badge&logo=modelcontextprotocol&logoColor=white) ![OpenAI API](https://img.shields.io/badge/OpenAI%20API-432D80?style=for-the-badge&logo=openai&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-7D284C?style=for-the-badge) ![Qdrant](https://img.shields.io/badge/Qdrant-B82D5B?style=for-the-badge)
+
+Sistemas multiagente · tool calling · guardrails · embeddings · prompt engineering · evaluación de recuperación · revisión humana.
+
+---
+
+### Frontend y diseño
+
+![TypeScript](https://img.shields.io/badge/TypeScript-2765A8?style=for-the-badge&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-16384A?style=for-the-badge&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-161616?style=for-the-badge&logo=nextdotjs&logoColor=white) ![Diseño UI](https://img.shields.io/badge/Dise%C3%B1o%20UI-74468B?style=for-the-badge)
+
+Interfaces web · generación y edición de imágenes con IA · creatividades publicitarias.
+
+---
+
+### Backend y APIs
+
+![Python](https://img.shields.io/badge/Python-326891?style=for-the-badge&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-08776A?style=for-the-badge&logo=fastapi&logoColor=white) ![APIs REST](https://img.shields.io/badge/APIs%20REST-1E5270?style=for-the-badge) ![WebSockets](https://img.shields.io/badge/WebSockets-374151?style=for-the-badge) ![OAuth](https://img.shields.io/badge/OAuth-475569?style=for-the-badge)
+
+APIs para conectar aplicaciones, agentes y servicios externos.
+
+---
+
+### Datos y persistencia
+
+![SQL](https://img.shields.io/badge/SQL-3E5473?style=for-the-badge) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-365D90?style=for-the-badge&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-A71E24?style=for-the-badge&logo=redis&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-301B65?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-315E86?style=for-the-badge&logo=numpy&logoColor=white)
+
+NoSQL · pipelines de datos.
+
+---
+
+### Automatización y herramientas de desarrollo
+
+![n8n](https://img.shields.io/badge/n8n-A82E51?style=for-the-badge&logo=n8n&logoColor=white) ![Activepieces](https://img.shields.io/badge/Activepieces-5740A8?style=for-the-badge) ![Eve](https://img.shields.io/badge/Eve-343E61?style=for-the-badge) ![Vercel AI SDK](https://img.shields.io/badge/Vercel%20AI%20SDK-171717?style=for-the-badge&logo=vercel&logoColor=white) ![Git](https://img.shields.io/badge/Git-B83D27?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-17699D?style=for-the-badge&logo=docker&logoColor=white)
+
+Coding agents · Spec-Driven Development · despliegue en Vercel.
+
+---
+
+### Marketing Tech y medición
+
+![Meta Ads](https://img.shields.io/badge/Meta%20Ads-1855A9?style=for-the-badge&logo=meta&logoColor=white) ![Resend](https://img.shields.io/badge/Resend-171717?style=for-the-badge&logo=resend&logoColor=white) ![Bigin CRM](https://img.shields.io/badge/Bigin%20CRM-217049?style=for-the-badge) ![GA4](https://img.shields.io/badge/GA4-A9550D?style=for-the-badge&logo=googleanalytics&logoColor=white) ![Google Tag Manager](https://img.shields.io/badge/Google%20Tag%20Manager-235BA5?style=for-the-badge&logo=googletagmanager&logoColor=white)
+
+Meta Conversions API · medición del anuncio al CRM.
 
 ## Proyectos destacados
 
