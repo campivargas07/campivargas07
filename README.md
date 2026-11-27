@@ -1,6 +1,6 @@
 # Carlos Vargas
 
-**AI Engineer · Agentes, RAG y automatización**  
+**AI Engineer | Agentes, RAG y Automatización de Marketing**  
 México · Abierto a oportunidades en México y remoto LATAM
 
 Construyo agentes que consultan documentos, usan herramientas y derivan casos a una persona cuando hace falta. Mi experiencia en diseño digital y marketing me ayuda a conectar esos sistemas con flujos de trabajo reales.
@@ -15,13 +15,9 @@ const carlos = {
 
 ## Stack técnico
 
-| Área | Herramientas y prácticas |
-| --- | --- |
-| Agentes y LLMs | LangGraph, LangChain, MCP, tool calling, guardrails y revisión humana |
-| RAG y evaluación | Qdrant, embeddings, búsqueda semántica y evaluación de recuperación |
-| Backend y datos | Python, FastAPI, APIs REST, OAuth, SQL y PostgreSQL |
-| Web y despliegue | TypeScript, Next.js, React, Vercel, Docker y Git |
-| Automatización y medición | Eve, Vercel AI SDK, Activepieces, Bigin, Meta Ads, GA4 y Meta Conversions API |
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=py,ts,nextjs,react,fastapi,postgres,docker,vercel,git,githubactions" />
+</p>
 
 ## Proyectos destacados
 
