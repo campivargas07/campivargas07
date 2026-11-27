@@ -14,10 +14,17 @@ const carlos = {
 ```
 
 ## Stack técnico
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=py,ts,nextjs,react,fastapi,postgres,docker,vercel,git,githubactions" />
-</p>
+```mermaid
+flowchart LR
+    A["🎨 Diseño<br/>Figma · Adobe"] --> B["📣 Captación<br/>Meta Ads · GA4"]
+    B --> C["💬 Conversación<br/>WhatsApp Cloud API · Next.js"]
+    C --> D["🤖 Agentes<br/>LangGraph · MCP · Vercel AI SDK"]
+    D --> E["📚 Conocimiento<br/>Qdrant · embeddings · RAG"]
+    D --> F["⚙️ Backend<br/>FastAPI · PostgreSQL"]
+    D --> G["🙋 Humano<br/>revisión y derivación"]
+    F --> H["💳 Venta<br/>Stripe · webhooks"]
+    H --> I["🔁 CRM y medición<br/>Activepieces · Bigin · Conversions API"]
+```
 
 ## Proyectos destacados
 
