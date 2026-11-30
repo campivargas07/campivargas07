@@ -1,7 +1,6 @@
 # Carlos Vargas
 
 **AI Engineer | Agentes, RAG y Automatización de Marketing**  
-México · Abierto a oportunidades en México y remoto LATAM
 
 Construyo agentes que consultan documentos, usan herramientas y derivan casos a una persona cuando hace falta. Mi experiencia en diseño y marketing digital me ayuda a conectar esos sistemas con flujos de trabajo reales.
 
